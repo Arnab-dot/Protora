@@ -1,0 +1,10 @@
+2026-04-08 12:01:48  INFO      ExamProctor — Connecting to ChromaDB at './proctor_db'…
+2026-04-08 12:01:48  INFO      ExamProctor — ChromaDB collections ready.
+2026-04-08 12:02:01  WARNING   tensorflow — From C:\Users\ARPIT\AppData\Roaming\Python\Python313\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2026-04-08 12:02:15  WARNING   ExamProctor — No face detected within retry window.
+2026-04-08 12:02:53  INFO      ExamProctor — Connecting to ChromaDB at './proctor_db'…
+2026-04-08 12:02:54  INFO      ExamProctor — ChromaDB collections ready.
+2026-04-08 12:02:59  WARNING   tensorflow — From C:\Users\ARPIT\AppData\Roaming\Python\Python313\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2026-04-08 12:03:27  WARNING   ExamProctor — Face embedding failed: Face could not be detected in numpy array.Please confirm that the picture is a face photo or consider to set enforce_detection param to False.

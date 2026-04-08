@@ -1,0 +1,1299 @@
+[
+  {
+    "event": "REGISTRATION",
+    "user_id": "student_01",
+    "timestamp": "2026-04-08T12:30:20.306576",
+    "status": "SUCCESS"
+  },
+  {
+    "event": "REGISTRATION",
+    "user_id": "student_02",
+    "timestamp": "2026-04-08T12:33:25.360059",
+    "status": "SUCCESS"
+  },
+  {
+    "event": "REGISTRATION",
+    "user_id": "student_03",
+    "timestamp": "2026-04-08T12:37:08.355021",
+    "status": "SUCCESS"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_03",
+    "timestamp": "2026-04-08T12:37:40.063053",
+    "face_cosine_distance": 0.7672,
+    "voice_cosine_distance": 0.483,
+    "face_match": false,
+    "voice_match": false,
+    "status": "ACCESS_DENIED"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_03",
+    "timestamp": "2026-04-08T12:37:59.100293",
+    "face_cosine_distance": 0.2373,
+    "voice_cosine_distance": 0.3679,
+    "face_match": true,
+    "voice_match": false,
+    "status": "ACCESS_DENIED"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_03",
+    "timestamp": "2026-04-08T12:38:12.461476",
+    "face_cosine_distance": 0.1079,
+    "voice_cosine_distance": 0.3693,
+    "face_match": true,
+    "voice_match": false,
+    "status": "ACCESS_DENIED"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_03",
+    "timestamp": "2026-04-08T12:38:29.019400",
+    "face_cosine_distance": 0.128,
+    "voice_cosine_distance": 0.5438,
+    "face_match": true,
+    "voice_match": false,
+    "status": "ACCESS_DENIED"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_03",
+    "timestamp": "2026-04-08T12:38:44.418826",
+    "face_cosine_distance": 0.6315,
+    "voice_cosine_distance": 0.324,
+    "face_match": false,
+    "voice_match": false,
+    "status": "ACCESS_DENIED"
+  },
+  {
+    "event": "REGISTRATION",
+    "user_id": "student_05",
+    "timestamp": "2026-04-08T12:46:40.983461",
+    "status": "SUCCESS"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_05",
+    "timestamp": "2026-04-08T12:47:08.783923",
+    "face_cosine_distance": 0.3991,
+    "voice_cosine_distance": 0.1786,
+    "face_match": true,
+    "voice_match": true,
+    "status": "ACCESS_GRANTED"
+  },
+  {
+    "event": "HEARTBEAT_OK",
+    "user_id": "student_05",
+    "timestamp": "2026-04-08T12:47:38.893458",
+    "check_number": 1,
+    "face_cosine_distance": 0.4328,
+    "voice_cosine_distance": null,
+    "face_ok": true,
+    "voice_ok": false,
+    "violation_score": 0,
+    "flagged": false
+  },
+  {
+    "event": "HEARTBEAT_OK",
+    "user_id": "student_05",
+    "timestamp": "2026-04-08T12:48:16.286734",
+    "check_number": 2,
+    "face_cosine_distance": 0.2849,
+    "voice_cosine_distance": null,
+    "face_ok": true,
+    "voice_ok": false,
+    "violation_score": 0,
+    "flagged": false
+  },
+  {
+    "event": "HEARTBEAT_OK",
+    "user_id": "student_05",
+    "timestamp": "2026-04-08T12:48:53.546273",
+    "check_number": 3,
+    "face_cosine_distance": 0.2627,
+    "voice_cosine_distance": null,
+    "face_ok": true,
+    "voice_ok": false,
+    "violation_score": 0,
+    "flagged": false
+  },
+  {
+    "event": "EXAM_ENDED",
+    "user_id": "student_05",
+    "timestamp": "2026-04-08T12:49:18.448354",
+    "reason": "Stopped via GUI"
+  },
+  {
+    "event": "REGISTRATION",
+    "user_id": "student_06",
+    "timestamp": "2026-04-08T12:56:35.652030",
+    "status": "SUCCESS"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_06",
+    "timestamp": "2026-04-08T12:57:07.674467",
+    "face_cosine_distance": 0.326,
+    "voice_cosine_distance": 0.1672,
+    "face_match": true,
+    "voice_match": true,
+    "status": "ACCESS_GRANTED"
+  },
+  {
+    "event": "HEARTBEAT_OK",
+    "user_id": "student_06",
+    "timestamp": "2026-04-08T12:57:17.713125",
+    "check_number": 1,
+    "face_cosine_distance": 0.253,
+    "voice_cosine_distance": null,
+    "face_ok": true,
+    "voice_ok": false,
+    "violation_score": 0,
+    "flagged": false
+  },
+  {
+    "event": "HEARTBEAT_OK",
+    "user_id": "student_06",
+    "timestamp": "2026-04-08T12:57:35.784948",
+    "check_number": 2,
+    "face_cosine_distance": 0.3968,
+    "voice_cosine_distance": null,
+    "face_ok": true,
+    "voice_ok": false,
+    "violation_score": 0,
+    "flagged": false
+  },
+  {
+    "event": "FACE_MISMATCH",
+    "user_id": "student_06",
+    "timestamp": "2026-04-08T12:57:53.870861",
+    "check_number": 3,
+    "face_cosine_distance": 0.5912,
+    "voice_cosine_distance": null,
+    "face_ok": false,
+    "voice_ok": false,
+    "violation_score": 1,
+    "flagged": false
+  },
+  {
+    "event": "FACE_MISMATCH",
+    "user_id": "student_06",
+    "timestamp": "2026-04-08T12:58:11.952706",
+    "check_number": 4,
+    "face_cosine_distance": 0.6076,
+    "voice_cosine_distance": null,
+    "face_ok": false,
+    "voice_ok": false,
+    "violation_score": 2,
+    "flagged": false
+  },
+  {
+    "event": "FACE_MISMATCH",
+    "user_id": "student_06",
+    "timestamp": "2026-04-08T12:58:29.999625",
+    "check_number": 5,
+    "face_cosine_distance": 0.6179,
+    "voice_cosine_distance": null,
+    "face_ok": false,
+    "voice_ok": false,
+    "violation_score": 3,
+    "flagged": true
+  },
+  {
+    "event": "FLAG_USER",
+    "user_id": "student_06",
+    "timestamp": "2026-04-08T12:58:38.084925",
+    "reason": "Violations 3/3"
+  },
+  {
+    "event": "REGISTRATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:04:03.689870",
+    "status": "SUCCESS"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:04:33.898672",
+    "face_cosine_distance": 0.6282,
+    "voice_cosine_distance": 0.3752,
+    "face_match": false,
+    "voice_match": true,
+    "status": "ACCESS_DENIED"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:05:01.007546",
+    "face_cosine_distance": 0.2679,
+    "voice_cosine_distance": 0.316,
+    "face_match": true,
+    "voice_match": true,
+    "status": "ACCESS_GRANTED"
+  },
+  {
+    "event": "HEARTBEAT_OK",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:05:08.033602",
+    "check_number": 1,
+    "face_cosine_distance": 0.3645,
+    "voice_cosine_distance": null,
+    "face_ok": true,
+    "voice_ok": false,
+    "violation_score": 0,
+    "flagged": false
+  },
+  {
+    "event": "HEARTBEAT_OK",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:05:23.067134",
+    "check_number": 2,
+    "face_cosine_distance": 0.2574,
+    "voice_cosine_distance": null,
+    "face_ok": true,
+    "voice_ok": false,
+    "violation_score": 0,
+    "flagged": false
+  },
+  {
+    "event": "HEARTBEAT_OK",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:05:38.151889",
+    "check_number": 3,
+    "face_cosine_distance": 0.4805,
+    "voice_cosine_distance": null,
+    "face_ok": true,
+    "voice_ok": false,
+    "violation_score": 0,
+    "flagged": false
+  },
+  {
+    "event": "HEARTBEAT_OK",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:05:53.207354",
+    "check_number": 4,
+    "face_cosine_distance": 0.2788,
+    "voice_cosine_distance": null,
+    "face_ok": true,
+    "voice_ok": false,
+    "violation_score": 0,
+    "flagged": false
+  },
+  {
+    "event": "EXAM_ENDED",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:06:04.402142",
+    "reason": "Stopped via GUI"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:11:46.102152",
+    "face_cosine_distance": 0.5224,
+    "voice_cosine_distance": 0.6053,
+    "face_match": false,
+    "voice_match": false,
+    "status": "ACCESS_DENIED"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:12:12.861968",
+    "face_cosine_distance": 0.7132,
+    "voice_cosine_distance": 0.4098,
+    "face_match": false,
+    "voice_match": true,
+    "status": "ACCESS_DENIED"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:12:39.283365",
+    "face_cosine_distance": 0.1141,
+    "voice_cosine_distance": 0.2427,
+    "face_match": true,
+    "voice_match": true,
+    "status": "ACCESS_GRANTED"
+  },
+  {
+    "event": "VOICE_MISMATCH",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:12:49.324045",
+    "check_number": 1,
+    "face_cosine_distance": 0.2771,
+    "voice_cosine_distance": 0.6431,
+    "face_ok": true,
+    "voice_ok": false,
+    "violation_score": 1,
+    "flagged": false
+  },
+  {
+    "event": "FACE_MISMATCH",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:13:08.929864",
+    "check_number": 2,
+    "face_cosine_distance": 0.5698,
+    "voice_cosine_distance": null,
+    "face_ok": false,
+    "voice_ok": false,
+    "violation_score": 2,
+    "flagged": false
+  },
+  {
+    "event": "HEARTBEAT_OK",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:13:28.504684",
+    "check_number": 3,
+    "face_cosine_distance": 0.2624,
+    "voice_cosine_distance": null,
+    "face_ok": true,
+    "voice_ok": false,
+    "violation_score": 2,
+    "flagged": false
+  },
+  {
+    "event": "HEARTBEAT_OK",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:13:48.008162",
+    "check_number": 4,
+    "face_cosine_distance": 0.2269,
+    "voice_cosine_distance": null,
+    "face_ok": true,
+    "voice_ok": false,
+    "violation_score": 2,
+    "flagged": false
+  },
+  {
+    "event": "FACE_MISMATCH",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:14:08.522274",
+    "check_number": 5,
+    "face_cosine_distance": 0.7589,
+    "voice_cosine_distance": null,
+    "face_ok": false,
+    "voice_ok": false,
+    "violation_score": 3,
+    "flagged": true
+  },
+  {
+    "event": "FLAG_USER",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:14:17.894654",
+    "reason": "Violations 3/3"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:15:40.396439",
+    "face_cosine_distance": 0.2995,
+    "voice_cosine_distance": 0.73,
+    "face_match": true,
+    "voice_match": false,
+    "status": "ACCESS_DENIED"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:16:17.918771",
+    "face_cosine_distance": 0.2639,
+    "voice_cosine_distance": 0.456,
+    "face_match": true,
+    "voice_match": true,
+    "status": "ACCESS_GRANTED"
+  },
+  {
+    "event": "FACE_MISMATCH",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:16:27.962791",
+    "check_number": 1,
+    "face_cosine_distance": 0.6288,
+    "voice_cosine_distance": null,
+    "face_ok": false,
+    "voice_ok": false,
+    "violation_score": 1,
+    "flagged": false
+  },
+  {
+    "event": "ABSENT_FACE",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:16:47.706960",
+    "check_number": 2,
+    "face_cosine_distance": null,
+    "voice_cosine_distance": null,
+    "face_ok": false,
+    "voice_ok": false,
+    "violation_score": 2,
+    "flagged": false
+  },
+  {
+    "event": "HEARTBEAT_OK",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:17:07.002989",
+    "check_number": 3,
+    "face_cosine_distance": 0.2635,
+    "voice_cosine_distance": null,
+    "face_ok": true,
+    "voice_ok": false,
+    "violation_score": 2,
+    "flagged": false
+  },
+  {
+    "event": "HEARTBEAT_OK",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:17:26.520185",
+    "check_number": 4,
+    "face_cosine_distance": 0.3372,
+    "voice_cosine_distance": null,
+    "face_ok": true,
+    "voice_ok": false,
+    "violation_score": 2,
+    "flagged": false
+  },
+  {
+    "event": "VOICE_MISMATCH",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:17:45.995852",
+    "check_number": 5,
+    "face_cosine_distance": 0.3764,
+    "voice_cosine_distance": 0.8678,
+    "face_ok": true,
+    "voice_ok": false,
+    "violation_score": 3,
+    "flagged": true
+  },
+  {
+    "event": "FLAG_USER",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:17:55.322873",
+    "reason": "Violations 3/3"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:34:27.880125",
+    "face_cosine_distance": 0.4489,
+    "voice_cosine_distance": 0.4844,
+    "face_match": true,
+    "voice_match": true,
+    "status": "ACCESS_GRANTED"
+  },
+  {
+    "event": "MULTIPLE_PERSONS",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:34:32.070101",
+    "violation_score": 1,
+    "flagged": false
+  },
+  {
+    "event": "MULTIPLE_PERSONS",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:34:33.528175",
+    "violation_score": 2,
+    "flagged": false
+  },
+  {
+    "event": "MULTIPLE_PERSONS",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:34:34.558053",
+    "violation_score": 3,
+    "flagged": true
+  },
+  {
+    "event": "FLAG_USER",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:34:35.560247",
+    "reason": "Score 3/3"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:35:35.597037",
+    "face_cosine_distance": 0.1012,
+    "voice_cosine_distance": 0.4769,
+    "face_match": true,
+    "voice_match": true,
+    "status": "ACCESS_GRANTED"
+  },
+  {
+    "event": "FACE_MISMATCH",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:35:53.312431",
+    "check_number": 1,
+    "face_cosine_distance": 0.7251,
+    "voice_cosine_distance": 0.6936,
+    "face_ok": false,
+    "voice_ok": false,
+    "violation_score": 2,
+    "flagged": false
+  },
+  {
+    "event": "FACE_MISMATCH",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:36:03.354555",
+    "check_number": 2,
+    "face_cosine_distance": 0.5736,
+    "voice_cosine_distance": null,
+    "face_ok": false,
+    "voice_ok": false,
+    "violation_score": 3,
+    "flagged": true
+  },
+  {
+    "event": "FLAG_USER",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:36:03.356049",
+    "reason": "Score 3/3"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:37:18.098400",
+    "face_cosine_distance": 0.5843,
+    "voice_cosine_distance": 0.46,
+    "face_match": false,
+    "voice_match": true,
+    "status": "ACCESS_DENIED"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:37:36.206167",
+    "face_cosine_distance": 0.5975,
+    "voice_cosine_distance": 0.5154,
+    "face_match": false,
+    "voice_match": true,
+    "status": "ACCESS_DENIED"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:37:58.573663",
+    "face_cosine_distance": 0.5757,
+    "voice_cosine_distance": 0.5295,
+    "face_match": false,
+    "voice_match": true,
+    "status": "ACCESS_DENIED"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:38:41.712560",
+    "face_cosine_distance": 0.6341,
+    "voice_cosine_distance": 0.4336,
+    "face_match": false,
+    "voice_match": true,
+    "status": "ACCESS_DENIED"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T13:39:12.945013",
+    "face_cosine_distance": 0.638,
+    "voice_cosine_distance": 0.4149,
+    "face_match": false,
+    "voice_match": true,
+    "status": "ACCESS_DENIED"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_03",
+    "timestamp": "2026-04-08T14:50:05.245544",
+    "face_cosine_distance": 0.5208,
+    "voice_cosine_distance": 0.618,
+    "face_match": false,
+    "voice_match": false,
+    "status": "ACCESS_DENIED"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T14:51:45.074537",
+    "face_cosine_distance": 0.1342,
+    "voice_cosine_distance": 0.4757,
+    "face_match": true,
+    "voice_match": true,
+    "status": "ACCESS_GRANTED"
+  },
+  {
+    "event": "HEARTBEAT_OK",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T14:52:02.659698",
+    "check_number": 1,
+    "face_cosine_distance": 0.3261,
+    "voice_cosine_distance": null,
+    "face_ok": true,
+    "voice_ok": false,
+    "violation_score": 0,
+    "flagged": false
+  },
+  {
+    "event": "VOICE_MISMATCH",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T14:52:13.057260",
+    "check_number": 2,
+    "face_cosine_distance": 0.2578,
+    "voice_cosine_distance": 0.868,
+    "face_ok": true,
+    "voice_ok": false,
+    "violation_score": 1,
+    "flagged": false
+  },
+  {
+    "event": "HEARTBEAT_OK",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T14:52:23.349126",
+    "check_number": 3,
+    "face_cosine_distance": 0.0817,
+    "voice_cosine_distance": null,
+    "face_ok": true,
+    "voice_ok": false,
+    "violation_score": 1,
+    "flagged": false
+  },
+  {
+    "event": "HEARTBEAT_OK",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T14:52:33.701949",
+    "check_number": 4,
+    "face_cosine_distance": 0.3179,
+    "voice_cosine_distance": null,
+    "face_ok": true,
+    "voice_ok": false,
+    "violation_score": 1,
+    "flagged": false
+  },
+  {
+    "event": "ABSENT_FACE",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T14:52:43.813798",
+    "check_number": 5,
+    "face_cosine_distance": null,
+    "voice_cosine_distance": null,
+    "face_ok": false,
+    "voice_ok": false,
+    "violation_score": 2,
+    "flagged": false
+  },
+  {
+    "event": "HEARTBEAT_OK",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T14:52:54.109213",
+    "check_number": 6,
+    "face_cosine_distance": 0.1685,
+    "voice_cosine_distance": null,
+    "face_ok": true,
+    "voice_ok": false,
+    "violation_score": 2,
+    "flagged": false
+  },
+  {
+    "event": "FACE_MISMATCH",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T14:53:04.457091",
+    "check_number": 7,
+    "face_cosine_distance": 0.5727,
+    "voice_cosine_distance": 0.9118,
+    "face_ok": false,
+    "voice_ok": false,
+    "violation_score": 4,
+    "flagged": true
+  },
+  {
+    "event": "FLAG_USER",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T14:53:04.459249",
+    "reason": "Score 4/3"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T14:58:35.324639",
+    "face_cosine_distance": 0.473,
+    "voice_cosine_distance": 0.306,
+    "face_match": true,
+    "voice_match": true,
+    "status": "ACCESS_GRANTED"
+  },
+  {
+    "event": "HEARTBEAT_OK",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T14:58:53.033505",
+    "check_number": 1,
+    "face_cosine_distance": 0.3904,
+    "voice_cosine_distance": null,
+    "face_ok": true,
+    "voice_ok": false,
+    "violation_score": 0,
+    "flagged": false
+  },
+  {
+    "event": "ABSENT_FACE",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T14:59:02.940210",
+    "check_number": 2,
+    "face_cosine_distance": null,
+    "voice_cosine_distance": null,
+    "face_ok": false,
+    "voice_ok": false,
+    "violation_score": 1,
+    "flagged": false
+  },
+  {
+    "event": "HEARTBEAT_OK",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T14:59:13.468309",
+    "check_number": 3,
+    "face_cosine_distance": 0.1563,
+    "voice_cosine_distance": null,
+    "face_ok": true,
+    "voice_ok": false,
+    "violation_score": 1,
+    "flagged": false
+  },
+  {
+    "event": "MULTIPLE_PERSONS",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T14:59:16.475879",
+    "violation_score": 2,
+    "flagged": false
+  },
+  {
+    "event": "MULTIPLE_PERSONS",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T14:59:17.502206",
+    "violation_score": 3,
+    "flagged": true
+  },
+  {
+    "event": "FLAG_USER",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T14:59:18.504286",
+    "reason": "Score 3/3"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T15:00:05.923930",
+    "face_cosine_distance": 0.5842,
+    "voice_cosine_distance": 0.5433,
+    "face_match": false,
+    "voice_match": true,
+    "status": "ACCESS_DENIED"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T15:00:25.764132",
+    "face_cosine_distance": 0.5625,
+    "voice_cosine_distance": 0.5039,
+    "face_match": false,
+    "voice_match": true,
+    "status": "ACCESS_DENIED"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T15:00:51.618962",
+    "face_cosine_distance": 0.3619,
+    "voice_cosine_distance": 0.3661,
+    "face_match": true,
+    "voice_match": true,
+    "status": "ACCESS_GRANTED"
+  },
+  {
+    "event": "MULTIPLE_PERSONS",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T15:00:58.822306",
+    "violation_score": 1,
+    "flagged": false
+  },
+  {
+    "event": "MULTIPLE_PERSONS",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T15:00:59.848048",
+    "violation_score": 2,
+    "flagged": false
+  },
+  {
+    "event": "MULTIPLE_PERSONS",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T15:01:00.872731",
+    "violation_score": 3,
+    "flagged": true
+  },
+  {
+    "event": "FLAG_USER",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T15:01:01.993877",
+    "reason": "Score 3/3"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T15:01:57.868157",
+    "face_cosine_distance": 0.5359,
+    "voice_cosine_distance": 0.4697,
+    "face_match": false,
+    "voice_match": true,
+    "status": "ACCESS_DENIED"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T15:02:19.151936",
+    "face_cosine_distance": 0.7454,
+    "voice_cosine_distance": 0.3791,
+    "face_match": false,
+    "voice_match": true,
+    "status": "ACCESS_DENIED"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T15:07:06.792317",
+    "face_cosine_distance": 0.5448,
+    "voice_cosine_distance": 0.4435,
+    "face_match": false,
+    "voice_match": true,
+    "status": "ACCESS_DENIED"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T15:07:27.878095",
+    "face_cosine_distance": 0.6925,
+    "voice_cosine_distance": 0.3766,
+    "face_match": false,
+    "voice_match": true,
+    "status": "ACCESS_DENIED"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T15:08:24.225601",
+    "face_cosine_distance": 0.3031,
+    "voice_cosine_distance": 0.4736,
+    "face_match": true,
+    "voice_match": true,
+    "status": "ACCESS_GRANTED"
+  },
+  {
+    "event": "CONTRABAND_DETECTED (cell phone)",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T15:08:32.801691",
+    "violation_score": 1,
+    "flagged": false
+  },
+  {
+    "event": "MULTIPLE_PERSONS",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T15:08:34.412629",
+    "violation_score": 2,
+    "flagged": false
+  },
+  {
+    "event": "MULTIPLE_PERSONS",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T15:08:35.441178",
+    "violation_score": 3,
+    "flagged": true
+  },
+  {
+    "event": "FLAG_USER",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T15:08:36.443202",
+    "reason": "Score 3/3"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T15:09:35.029756",
+    "face_cosine_distance": 0.7475,
+    "voice_cosine_distance": 0.4653,
+    "face_match": false,
+    "voice_match": true,
+    "status": "ACCESS_DENIED"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T15:10:48.413462",
+    "face_cosine_distance": 0.6579,
+    "voice_cosine_distance": 0.4476,
+    "face_match": false,
+    "voice_match": true,
+    "status": "ACCESS_DENIED"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T15:12:49.631040",
+    "face_cosine_distance": 0.8027,
+    "voice_cosine_distance": 0.433,
+    "face_match": false,
+    "voice_match": true,
+    "status": "ACCESS_DENIED"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T15:13:11.879081",
+    "face_cosine_distance": 0.7984,
+    "voice_cosine_distance": 0.4177,
+    "face_match": false,
+    "voice_match": true,
+    "status": "ACCESS_DENIED"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T15:13:53.921685",
+    "face_cosine_distance": 0.8188,
+    "voice_cosine_distance": 0.4541,
+    "face_match": false,
+    "voice_match": true,
+    "status": "ACCESS_DENIED"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T15:15:40.000058",
+    "face_cosine_distance": 0.7978,
+    "voice_cosine_distance": 0.4217,
+    "face_match": false,
+    "voice_match": true,
+    "status": "ACCESS_DENIED"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T15:24:30.834353",
+    "face_cosine_distance": 0.7876,
+    "voice_cosine_distance": 0.5066,
+    "face_match": false,
+    "voice_match": true,
+    "status": "ACCESS_DENIED"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_11",
+    "timestamp": "2026-04-08T15:28:06.101988",
+    "face_cosine_distance": 0.778,
+    "voice_cosine_distance": 0.5095,
+    "face_match": false,
+    "voice_match": true,
+    "status": "ACCESS_DENIED"
+  },
+  {
+    "event": "REGISTRATION",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:31:45.721107",
+    "status": "SUCCESS"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:32:33.795689",
+    "face_cosine_distance": 0.0281,
+    "voice_cosine_distance": 0.2154,
+    "face_match": true,
+    "voice_match": true,
+    "status": "ACCESS_GRANTED"
+  },
+  {
+    "event": "GAZE_AWAY",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:32:41.244929",
+    "violation_score": 1,
+    "flagged": false
+  },
+  {
+    "event": "MOUTH_MOVEMENT",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:32:42.103222",
+    "violation_score": 2,
+    "flagged": false
+  },
+  {
+    "event": "GAZE_AWAY",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:32:43.738923",
+    "violation_score": 3,
+    "flagged": true
+  },
+  {
+    "event": "FLAG_USER",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:32:43.742168",
+    "reason": "Score 3/3"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:33:48.435159",
+    "face_cosine_distance": 0.0422,
+    "voice_cosine_distance": 0.1949,
+    "face_match": true,
+    "voice_match": true,
+    "status": "ACCESS_GRANTED"
+  },
+  {
+    "event": "GAZE_AWAY",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:33:55.760486",
+    "violation_score": 1,
+    "flagged": false
+  },
+  {
+    "event": "MOUTH_MOVEMENT",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:33:55.764540",
+    "violation_score": 2,
+    "flagged": false
+  },
+  {
+    "event": "GAZE_AWAY",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:33:58.336335",
+    "violation_score": 3,
+    "flagged": true
+  },
+  {
+    "event": "MOUTH_MOVEMENT",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:33:58.339886",
+    "violation_score": 4,
+    "flagged": true
+  },
+  {
+    "event": "FLAG_USER",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:33:58.668329",
+    "reason": "Score 4/3"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:35:40.110324",
+    "face_cosine_distance": 0.0788,
+    "voice_cosine_distance": 0.3002,
+    "face_match": true,
+    "voice_match": true,
+    "status": "ACCESS_GRANTED"
+  },
+  {
+    "event": "GAZE_AWAY",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:35:47.474149",
+    "violation_score": 1,
+    "flagged": false
+  },
+  {
+    "event": "MOUTH_MOVEMENT",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:35:47.478162",
+    "violation_score": 2,
+    "flagged": false
+  },
+  {
+    "event": "GAZE_AWAY",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:35:49.971365",
+    "violation_score": 3,
+    "flagged": true
+  },
+  {
+    "event": "MOUTH_MOVEMENT",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:35:49.975246",
+    "violation_score": 4,
+    "flagged": true
+  },
+  {
+    "event": "FLAG_USER",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:35:50.010402",
+    "reason": "Score 4/3"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:42:15.558943",
+    "face_cosine_distance": 0.918,
+    "voice_cosine_distance": 0.4528,
+    "face_match": false,
+    "voice_match": true,
+    "status": "ACCESS_DENIED"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:42:41.216550",
+    "face_cosine_distance": 0.2754,
+    "voice_cosine_distance": 0.3352,
+    "face_match": true,
+    "voice_match": true,
+    "status": "ACCESS_GRANTED"
+  },
+  {
+    "event": "MULTIPLE_PERSONS",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:42:48.612602",
+    "violation_score": 1,
+    "flagged": false
+  },
+  {
+    "event": "MULTIPLE_PERSONS",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:42:49.975147",
+    "violation_score": 2,
+    "flagged": false
+  },
+  {
+    "event": "MULTIPLE_PERSONS",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:42:51.019073",
+    "violation_score": 3,
+    "flagged": true
+  },
+  {
+    "event": "FLAG_USER",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:42:52.147351",
+    "reason": "Score 3/3"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:44:19.235820",
+    "face_cosine_distance": 0.0655,
+    "voice_cosine_distance": 0.3211,
+    "face_match": true,
+    "voice_match": true,
+    "status": "ACCESS_GRANTED"
+  },
+  {
+    "event": "FACE_MISMATCH",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:44:39.212862",
+    "check_number": 1,
+    "face_cosine_distance": 0.8352,
+    "voice_cosine_distance": null,
+    "face_ok": false,
+    "voice_ok": false,
+    "violation_score": 1,
+    "flagged": false
+  },
+  {
+    "event": "HEARTBEAT_OK",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:44:49.357171",
+    "check_number": 2,
+    "face_cosine_distance": 0.1181,
+    "voice_cosine_distance": null,
+    "face_ok": true,
+    "voice_ok": false,
+    "violation_score": 1,
+    "flagged": false
+  },
+  {
+    "event": "CONTRABAND_DETECTED (laptop)",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:44:53.549155",
+    "violation_score": 2,
+    "flagged": false
+  },
+  {
+    "event": "HEARTBEAT_OK",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:44:59.231319",
+    "check_number": 3,
+    "face_cosine_distance": 0.1966,
+    "voice_cosine_distance": null,
+    "face_ok": true,
+    "voice_ok": false,
+    "violation_score": 2,
+    "flagged": false
+  },
+  {
+    "event": "CONTRABAND_DETECTED (laptop)",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:44:59.386161",
+    "violation_score": 3,
+    "flagged": true
+  },
+  {
+    "event": "FLAG_USER",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:44:59.391884",
+    "reason": "Score 3/3"
+  },
+  {
+    "event": "VERIFICATION",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:46:13.507212",
+    "face_cosine_distance": 0.0782,
+    "voice_cosine_distance": 0.4595,
+    "face_match": true,
+    "voice_match": true,
+    "status": "ACCESS_GRANTED"
+  },
+  {
+    "event": "CONTRABAND_DETECTED (cell phone)",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:46:23.185903",
+    "violation_score": 1,
+    "flagged": false
+  },
+  {
+    "event": "FACE_MISMATCH",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:46:34.014367",
+    "check_number": 1,
+    "face_cosine_distance": 0.756,
+    "voice_cosine_distance": 0.4951,
+    "face_ok": false,
+    "voice_ok": true,
+    "violation_score": 2,
+    "flagged": false
+  },
+  {
+    "event": "HEARTBEAT_OK",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:46:43.993405",
+    "check_number": 2,
+    "face_cosine_distance": 0.1593,
+    "voice_cosine_distance": 0.5968,
+    "face_ok": true,
+    "voice_ok": true,
+    "violation_score": 2,
+    "flagged": false
+  },
+  {
+    "event": "HEARTBEAT_OK",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:46:54.213156",
+    "check_number": 3,
+    "face_cosine_distance": 0.1532,
+    "voice_cosine_distance": null,
+    "face_ok": true,
+    "voice_ok": false,
+    "violation_score": 2,
+    "flagged": false
+  },
+  {
+    "event": "MULTIPLE_PERSONS",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:46:57.198803",
+    "violation_score": 3,
+    "flagged": true
+  },
+  {
+    "event": "FLAG_USER",
+    "user_id": "student_12",
+    "timestamp": "2026-04-08T15:46:58.203516",
+    "reason": "Score 3/3"
+  }
+]
